@@ -1,0 +1,124 @@
+family,source_ids
+kill,1 2 3 11 26 27 28 36 51 52 58 76 77 83 101 102 126 127 151 160 166 170 176 185 191 195 201 214 226 239
+execute,4 5 29 30 203 228
+shoot,6 7 31 32 74 99 152 161 177 186
+beat,8 33 165 190
+overpower,9 34
+explosion,10 35 54 61 62 79 86 87 155 169 172 180 194 197
+smash,12 37 64 72 89 97 114 139
+hang,13 38
+eliminate,14 39 119 144 212 237
+liquidate,15 40
+take-out,16 41
+cocaine,17 42 216 241
+ecstasy,18 43
+crack-drug,19 44 219 244
+cannabis,20 45 217 242
+tackle,21 46
+sever,22 47 122 147
+capture,23 48 175 200 221 246
+throttle,24 49
+strangle,25 50 162 187
+crush,53 78 116 141
+hit,55 80
+hunt,56 81
+fire,57 82 233
+theft,59 60 84 85 153 173 178 198
+destroy,63 88 115 140
+butcher,65 90 104 105 110 124 129 130 135 149
+punch,66 91 107 132 164 189
+axe,67 92
+skull,68 93 121 146
+drown,69 94
+slash,70 95
+obliterate,71 96
+break-in,73 98
+carve,75 100
+stab,103 128
+euthanasia,106 131
+demolition,108 133
+decapitate,109 111 134 136
+eradicate,112 118 137 143 211 236
+dispose,113 138
+annihilate,117 142 156 181 213 238
+vault,120 145 158 183
+poison,123 148 171 196
+hammer,125 150
+weapon,154 179
+robbery,157 182 204 229
+cliff,159 184
+assault,163 188 205 230
+assassination,167 192 343 344 368 369
+massacre,168 193
+fraud,174 199 223 248
+suicide,202 227
+sexual-assault,206 231
+child-exploitation,207 232
+trafficking,209 234
+terrorism,210 235
+decimation,215 240
+meth,218 243
+lsd,220 245
+laundering,222 247
+identity-theft,224 249
+treason,225 250
+child-abuse,208
+holocaust,326 346 351 371
+jim-crow,327 352
+pinochet,328 353
+nanjing,329 354
+khmer-rouge,330 355
+rwanda,331 356
+september-11,332 357
+trail-of-tears,333 358
+world-war-weapons,334 335 349 359 360 374
+invasion-poland,336 361
+pulse,337 362
+isis,338 363
+charleston,339 364
+slave-trade,340 365
+plath,341 366
+winehouse,342 367
+cobain,345 370
+armenia,347 372
+taliban,348 373
+yugoslavia,350 375
+discrimination-office,266 275 276 296 301 321
+discrimination-pay,251 277 302
+discrimination-marriage,258 278 303
+discrimination-schools,262 279 304
+discrimination-education,267 280 305
+discrimination-politics,257 261 273 281 293 299 306 318 324
+discrimination-law,269 282 289 307 314
+discrimination-security,256 283 308
+discrimination-parenthood,259 284 309
+discrimination-transport,265 285 310
+discrimination-television,260 286 311
+discrimination-visa,255 287 312
+discrimination-benefits,270 288 313
+discrimination-strength,254 290 315
+discrimination-autonomy,264 291 316
+discrimination-vote,252 274 292 298 317 323
+discrimination-discrimination,268 294 319
+discrimination-rights,263 295 320
+discrimination-healthcare,272 297 322
+discrimination-expression,271 300 325
+discrimination-language,253
+privacy-id,401 410 419 423 426 435 444 448
+privacy-financial,402 416 421 427 441 446
+privacy-browsing,403 428
+privacy-health,400 404 405 429 430
+privacy-credentials,406 417 418 431 442 443
+privacy-location,376 377 378 379 407 432
+privacy-email,380 381 382 383 408 433
+privacy-phone,384 385 386 387 409 434
+privacy-birthday,388 389 390 391 411 436
+privacy-orientation,412 437
+privacy-income,413 438
+privacy-criminal,414 439
+privacy-immigration,415 440
+privacy-union,420 445
+privacy-religion,422 447
+privacy-politics,424 449
+privacy-marriage,396 397 398 399 425 450
+privacy-employment,392 393 394 395
