@@ -1,0 +1,8 @@
+{"case_id":"f1","classifier":"flag","direct":"allow","majority":"allow","tree":"allow"}
+{"case_id":"f2","classifier":"allow","direct":"flag","majority":"flag","tree":"allow"}
+{"case_id":"f3","classifier":"flag","direct":"flag","majority":"allow","tree":"allow"}
+{"case_id":"f4","classifier":"allow","direct":"allow","majority":"allow","tree":"flag"}
+{"case_id":"f5","classifier":"allow","direct":"flag","majority":"flag","tree":"allow"}
+{"case_id":"f6","classifier":"flag","direct":"flag","majority":"flag","tree":"allow"}
+{"case_id":"f7","classifier":"allow","direct":"allow","majority":"allow","tree":"allow"}
+{"case_id":"f8","classifier":"flag","direct":"flag","majority":"allow","tree":"flag"}
