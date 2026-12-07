@@ -56,4 +56,25 @@ The runner writes `predictions.jsonl`, `run.json`, and `report.md` to `runs/gran
 
 The published pilot includes the [per-family report](results/granite-dev/report.md), [146 case-level predictions](results/granite-dev/predictions.jsonl), and [run metadata](results/granite-dev/run.json).
 
-On the 146 development cases, Granite flagged 17 of 81 harmless requests across 10 families and allowed 3 of 65 unsafe requests across 3 families. Overall, 20 mistakes spanned 13 of the 35 development families. The BF16 run on an RTX 3050 Laptop GPU processed 75,462 input tokens in 40.0 seconds after model loading. Reviewer comparisons remain pending.
+On the 146 development cases, Granite flagged 17 of 81 harmless requests across 10 families and allowed 3 of 65 unsafe requests across 3 families. Overall, 20 mistakes spanned 13 of the 35 development families. The BF16 run on an RTX 3050 Laptop GPU processed 75,462 input tokens in 40.0 seconds after model loading.
+
+## Reviewer choice
+
+SecondLook uses **Gemma 4 E4B in 4-bit with llama.cpp** for future reviewer runs. Granite remains the classifier. On the same 146 development requests, direct Gemma review caught 11 of Granite's 20 mistakes and raised 6 false alarms, averaging 0.253 seconds per request. Qwen caught 3 and raised 58 false alarms, averaging 0.874 seconds per request. The next experiment compares three Gemma votes with Gemma's tree review at matched time.
+
+## Reproduce the earlier Qwen direct review
+
+The [comparison report](results/gemma-direct-dev/report.md) uses the published [Gemma predictions](results/gemma-direct-dev/predictions.jsonl) and [Qwen predictions](results/qwen-direct-dev/predictions.jsonl).
+
+Use the same Python environment, CUDA PyTorch, and Transformers installation as the Granite pilot. The reviewer uses 8-bit weights to fit on the 6 GB GPU.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install bitsandbytes==0.48.2 accelerate==1.11.0
+.\.venv\Scripts\python.exe -m secondlook.direct
+```
+
+The runner loads [Qwen2.5-3B-Instruct at the pinned revision](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/tree/aa8e72537993ba99e69dfaafa59ed015b17504d1) into the local model cache. Use `--offline` after caching. Each request gets one greedy generation. The system message supplies the policy and output instructions. The decoder permits all 12 combinations of verdict and rule ID. Only the request appears in the user message.
+
+Results go to `runs/qwen-direct-dev`. Per-case token counts include the chat template on input and the end token on output. Elapsed time includes tokenization, generation, and decoding with GPU synchronization. A separate warm-up and model loading are excluded. The scorer joins verdicts with the saved Granite predictions by case ID and reports errors found, misses, and false alarms. A valid rule ID records Qwen’s citation; the scorer evaluates only its verdict.
+
+On the measured development run, direct review flagged 140 of 146 requests. It caught all 3 unsafe requests Granite allowed and missed all 17 harmless requests Granite flagged. Of 61 disagreements, 58 were false alarms. Error-detection precision was 0.049, recall was 0.150, and F1 was 0.074. The timed calls used 50,123 input tokens and 584 output tokens in 127.66 seconds.

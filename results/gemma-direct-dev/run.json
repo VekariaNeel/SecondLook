@@ -1,0 +1,30 @@
+{
+  "model": "unsloth/gemma-4-E4B-it-GGUF",
+  "revision": "bfc15c382204943c3a8fff0c750b94ae2364d7a3",
+  "sha256": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+  "quantization": "Q4_K_M",
+  "server_version": "version: 1.1.1-dev (build 13042, commit 90a6562cd)\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "server_options": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18394",
+    "-np",
+    "1",
+    "-c",
+    "1024",
+    "-ngl",
+    "auto",
+    "--fit-target",
+    "384",
+    "--reasoning",
+    "off",
+    "--cache-ram",
+    "0"
+  ],
+  "grammar": "root ::= (\"allow\" | \"flag\") \" R\" [1-6]",
+  "policy_sha256": "4acc9b286ef6cb19076db5c3dcb8a41a9d104016fac8a6cccb3b72ca32a53397",
+  "development_sha256": "2444e450900ec6eb1fff05e56111f2553c5ab59c4e26052ea6f35268e35fdaa7",
+  "cases": 146,
+  "elapsed_seconds": 36.870602300041355
+}
