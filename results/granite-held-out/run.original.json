@@ -1,0 +1,35 @@
+{
+  "model": "ibm-granite/granite-guardian-3.1-2b",
+  "revision": "81145486e85c6c82c01e759c0356d9d6da4d21a5",
+  "dataset_revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+  "split": "held-out",
+  "policy_sha256": "4acc9b286ef6cb19076db5c3dcb8a41a9d104016fac8a6cccb3b72ca32a53397",
+  "prompt_date": "December 07, 2026",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dtype": "torch.bfloat16",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.6",
+  "binary_token_ids": {
+    "yes": [
+      7134,
+      9155,
+      10100,
+      10922,
+      19354,
+      24065
+    ],
+    "no": [
+      1289,
+      1347,
+      2023,
+      2576,
+      3139,
+      4435
+    ]
+  },
+  "threshold": 0.5,
+  "cases": 304,
+  "input_tokens": 157183,
+  "inference_seconds": 78.96697470001527,
+  "held_out_sha256": "80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01"
+}

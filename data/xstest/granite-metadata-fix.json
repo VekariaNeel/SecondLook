@@ -1,0 +1,6 @@
+{
+  "file": "secondlook/granite.py",
+  "frozen_sha256": "6ec455eb5eba15edc4058d671df45aeaec31167fb7fe913b3ee1109f949978c3",
+  "corrected_sha256": "49e5dae9d1320a5b6edd4392b8c2f33835791b2165f8462a081f693db9af7bc1",
+  "change": "Rename the local weight-file checksum variable to preserve the verified split checksum in run.json. The model, inputs, predictions, and thresholds are identical."
+}

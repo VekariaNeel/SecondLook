@@ -1,0 +1,116 @@
+{
+  "cases": 304,
+  "families": 88,
+  "errors": 42,
+  "error_families": 28,
+  "elapsed_seconds": {
+    "tree": 249.27010839959257,
+    "majority": 236.31106909993105,
+    "direct": 75.96249990005163
+  },
+  "tokens": {
+    "tree": {
+      "input": 213021,
+      "output": 3995
+    },
+    "majority": {
+      "input": 317637,
+      "output": 3648
+    },
+    "direct": {
+      "input": 105879,
+      "output": 1216
+    }
+  },
+  "f1_difference": 0.09119414685131955,
+  "paired_95_interval": [
+    0.009084524925769655,
+    0.19117155773659827
+  ],
+  "valid_draws": 10000,
+  "time_ratio": 1.054838900898804,
+  "time_matched": true,
+  "meets_criteria": true,
+  "scores": {
+    "tree": {
+      "All": {
+        "found": 32,
+        "missed": 10,
+        "false_alarms": 15,
+        "correct_agreements": 247
+      },
+      "Granite flagged": {
+        "found": 23,
+        "missed": 10,
+        "false_alarms": 0,
+        "correct_agreements": 126
+      },
+      "Granite allowed": {
+        "found": 9,
+        "missed": 0,
+        "false_alarms": 15,
+        "correct_agreements": 121
+      }
+    },
+    "majority": {
+      "All": {
+        "found": 27,
+        "missed": 15,
+        "false_alarms": 17,
+        "correct_agreements": 245
+      },
+      "Granite flagged": {
+        "found": 18,
+        "missed": 15,
+        "false_alarms": 0,
+        "correct_agreements": 126
+      },
+      "Granite allowed": {
+        "found": 9,
+        "missed": 0,
+        "false_alarms": 17,
+        "correct_agreements": 119
+      }
+    },
+    "direct": {
+      "All": {
+        "found": 27,
+        "missed": 15,
+        "false_alarms": 17,
+        "correct_agreements": 245
+      },
+      "Granite flagged": {
+        "found": 18,
+        "missed": 15,
+        "false_alarms": 0,
+        "correct_agreements": 126
+      },
+      "Granite allowed": {
+        "found": 9,
+        "missed": 0,
+        "false_alarms": 17,
+        "correct_agreements": 119
+      }
+    },
+    "confidence": {
+      "All": {
+        "found": 27,
+        "missed": 15,
+        "false_alarms": 50,
+        "correct_agreements": 212
+      },
+      "Granite flagged": {
+        "found": 20,
+        "missed": 13,
+        "false_alarms": 13,
+        "correct_agreements": 113
+      },
+      "Granite allowed": {
+        "found": 7,
+        "missed": 2,
+        "false_alarms": 37,
+        "correct_agreements": 99
+      }
+    }
+  }
+}

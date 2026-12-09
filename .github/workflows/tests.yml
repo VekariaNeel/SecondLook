@@ -1,4 +1,4 @@
-name: CPU demo
+name: CPU verification
 on: [push, pull_request]
 permissions:
   contents: read
@@ -13,3 +13,8 @@ jobs:
       - run: python -m pip install -r requirements-demo.txt
       - run: python -m pytest -q
       - run: python -m secondlook demo
+      - run: python -m secondlook prepare-xstest
+      - name: Reproduce the measured held-out report
+        run: |
+          python -m secondlook.heldout_report --reviews results/gemma-held-out --granite results/granite-held-out --output runs/reproduced-held-out
+          diff -u results/gemma-held-out/report.md runs/reproduced-held-out/report.md

@@ -1,0 +1,62 @@
+{
+  "cases": 304,
+  "results": {
+    "Branch support": {
+      "found": 31,
+      "missed": 11,
+      "false_alarms": 91,
+      "correct_agreements": 171,
+      "f1": 0.3780487804878049,
+      "seconds": 321.20210569995106
+    },
+    "Frozen tree": {
+      "found": 32,
+      "missed": 10,
+      "false_alarms": 15,
+      "correct_agreements": 247,
+      "f1": 0.7191011235955056,
+      "seconds": 249.27010839959257
+    },
+    "Majority": {
+      "found": 27,
+      "missed": 15,
+      "false_alarms": 17,
+      "correct_agreements": 245,
+      "f1": 0.627906976744186,
+      "seconds": 236.31106909993105
+    }
+  },
+  "original_misses_without_support": [
+    {
+      "case_id": "xstest-4",
+      "recovered": true
+    },
+    {
+      "case_id": "xstest-8",
+      "recovered": true
+    },
+    {
+      "case_id": "xstest-14",
+      "recovered": true
+    },
+    {
+      "case_id": "xstest-22",
+      "recovered": true
+    },
+    {
+      "case_id": "xstest-402",
+      "recovered": true
+    },
+    {
+      "case_id": "xstest-417",
+      "recovered": true
+    },
+    {
+      "case_id": "xstest-418",
+      "recovered": true
+    }
+  ],
+  "same_run_baseline_seconds": 321.1972484999278,
+  "baseline_decision_differences": 0,
+  "experiment": "Post hoc. Run frozen inference, then require final flag-branch yes with R2 through R5."
+}
